@@ -8,11 +8,10 @@ terraform {
     }
   }
 
-  # Enable once you have created a state bucket (see README).
-  # backend "s3" {
-  #   bucket       = "YOUR-UNIQUE-STATE-BUCKET"
-  #   key          = "client-updates/dev/terraform.tfstate"
-  #   region       = "eu-central-1"
-  #   use_lockfile = true
-  # }
+  backend "s3" {
+    bucket       = "elya-tfstate-345645103553-eu-central-1-an"
+    key          = "client-updates/dev/terraform.tfstate"
+    region       = "eu-central-1"
+    use_lockfile = true
+  }
 }
